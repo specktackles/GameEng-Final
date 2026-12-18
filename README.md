@@ -9,7 +9,7 @@ For this requirement, the Enemy Spawner is acting as a Factory, since all the en
 
 
 ### Observer & State
-The 2 functions are stuck in a permanent loop, and only run when one another completes. Essentially, the "On Success" control flow pin is acting like a "callback" of sorts, and the 2 functions call each other, eliminating the need for a polling system.
+The 2 functions are stuck in a permanent loop, subscribed to each others' completions, and only run when one another completes. Essentially, the "On Success" control flow pin is acting like a "callback" of sorts, and the 2 functions call each other, eliminating the need for a polling system.
 
 <img width="600" src="https://github.com/user-attachments/assets/f00f4780-6a59-46a3-8a83-fc14cca608d7" />
 
